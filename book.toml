@@ -1,0 +1,27 @@
+[book]
+title = "HyperHyperion documentation"
+description = "How to use HyperHyperion, a Rust version of the Hyperion mainframe emulator"
+language = "en"
+src = "docs"
+
+[build]
+build-dir = "build/docs"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+# theme/head.hbs adds the brand colors and fonts from site/brand.
+additional-css = ["theme/docs.css"]
+git-repository-url = "https://github.com/HyperHyperion/HyperHyperion.github.io"
+site-url = "/docs/"
+no-section-label = true
+
+[output.html.fold]
+enable = true
+level = 0
+
+[output.html.search]
+limit-results = 30
+use-boolean-and = true
+heading-split-level = 4

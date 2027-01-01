@@ -1,0 +1,152 @@
+# The pages of the documentation, and the Hyperion file that each one comes from.
+# `stage` is the port stage that delivers the feature. See docs/project/status.md.
+# Stage 0 marks a page that is history or background, and not a feature.
+
+[upstream]
+repository = "https://github.com/SDL-Hercules-390/hyperion"
+commit = "e4b3c8b8a65cbbcaa81f41601ddfae5f99903c27"
+
+[[section]]
+title = "Guide"
+pages = [
+  { slug = "guide/install-and-operate", source = "html/hercinst.html", title = "Install and operate", stage = 3 },
+  { slug = "guide/configuration-file", source = "html/hercconf.html", title = "Configuration file", stage = 3 },
+  { slug = "guide/create-disks", source = "html/hercload.html", title = "Create disk volumes", stage = 7 },
+  { slug = "guide/compressed-disks", source = "html/cckddasd.html", title = "Compressed disks (CCKD)", stage = 3 },
+  { slug = "guide/terminals", source = "html/telnet.html", title = "Terminals and Telnet", stage = 3 },
+  { slug = "guide/socket-reader", source = "html/hercrdr.html", title = "Socket card reader", stage = 3 },
+  { slug = "guide/tcp-ip", source = "html/herctcp.html", title = "TCP/IP networking", stage = 5 },
+  { slug = "guide/shared-devices", source = "html/shared.html", title = "Shared device server", stage = 7 },
+  { slug = "guide/rexx", source = "html/rexx.html", title = "REXX scripts", stage = 7 },
+  { slug = "guide/faq", source = "html/hercfaq.html", title = "Frequently asked questions", stage = 0 },
+  { slug = "guide/support", source = "html/hercsupp.html", title = "Hyperion technical support", stage = 0 },
+]
+
+[[section]]
+title = "Reference"
+pages = [
+  { slug = "reference/commands", source = "cmdtab.h", title = "Console commands", stage = 3 },
+  { slug = "reference/automatic-operator", source = "readme/README.HAO.md", title = "Automatic operator", stage = 7 },
+  { slug = "reference/no-ui-mode", source = "readme/README.DAEMON.md", title = "No user interface mode", stage = 3 },
+  { slug = "reference/logo", source = "readme/README.HERCLOGO.md", title = "3270 logo screen", stage = 3 },
+  { slug = "reference/trace-file", source = "readme/README.TRACEFILE.md", title = "Trace to file", stage = 7 },
+  { slug = "reference/rexx-support", source = "readme/README.REXX.md", title = "REXX support", stage = 7 },
+  { slug = "reference/cckd-format", source = "man/cckd.4", title = "CCKD file format", stage = 3 },
+  { slug = "reference/cckddiag", source = "man/cckddiag.1", title = "cckddiag utility", stage = 7 },
+  { slug = "reference/dasdseq", source = "man/dasdseq.1", title = "dasdseq utility", stage = 7 },
+  { slug = "reference/vmfplc2-utility", source = "man/vmfplc2.1", title = "vmfplc2 utility", stage = 7 },
+  { slug = "reference/maketape", source = "readme/README.MAKETAPE.md", title = "maketape utility", stage = 7 },
+  { slug = "reference/vmfplc2", source = "readme/README.VMFPLC2.md", title = "VMFPLC2 tapes", stage = 7 },
+]
+
+[[section]]
+title = "Devices and networks"
+pages = [
+  { slug = "devices/cckd64", source = "readme/README.CCKD64.md", title = "CCKD64 disk images", stage = 3 },
+  { slug = "devices/tape", source = "readme/README.TAPE.md", title = "Tape", stage = 5 },
+  { slug = "devices/networking", source = "readme/README.NETWORKING.md", title = "Network devices", stage = 5 },
+  { slug = "devices/sna", source = "readme/README.SNA.md", title = "SNA", stage = 5 },
+  { slug = "devices/bsc-2703", source = "readme/README.COMMADPT.md", title = "2703 BSC lines", stage = 5 },
+  { slug = "devices/tcpnje", source = "readme/README.TCPNJE.md", title = "NJE over TCP/IP", stage = 5 },
+  { slug = "devices/setuid", source = "readme/README.SETUID.md", title = "Network permissions (setuid)", stage = 5 },
+]
+
+[[section]]
+title = "Processor facilities"
+pages = [
+  { slug = "processor/ecps-vm", source = "readme/README.ECPSVM.md", title = "ECPS:VM", stage = 6 },
+  { slug = "processor/s370-extensions", source = "readme/README.S37X.md", title = "S/370 instruction extensions", stage = 6 },
+  { slug = "processor/cmpsc", source = "readme/README.CMPSC.md", title = "Compression call (CMPSC)", stage = 6 },
+  { slug = "processor/tcpip-instruction", source = "readme/README.TCPIP.md", title = "TCPIP (X'75') instruction", stage = 6 },
+  { slug = "processor/host-access", source = "readme/README.HRAF.md", title = "Host resource access facility", stage = 6 },
+  { slug = "processor/add-facilities", source = "readme/README.FACILITIES.md", title = "Add facilities to Hyperion", stage = 0 },
+]
+
+[[section]]
+title = "System messages"
+index = { slug = "messages/index", source = "html/hercmsg.html", title = "System messages", stage = 0 }
+pages = [
+  { slug = "messages/ca", source = "html/hercmsca.html", title = "CA: communication adapter", stage = 0 },
+  { slug = "messages/cf", source = "html/hercmscf.html", title = "CF: configuration", stage = 0 },
+  { slug = "messages/cp", source = "html/hercmscp.html", title = "CP: CPU emulation", stage = 0 },
+  { slug = "messages/ct", source = "html/hercmsct.html", title = "CT: channel-to-channel", stage = 0 },
+  { slug = "messages/cu", source = "html/hercmscu.html", title = "CU: CCKD utilities", stage = 0 },
+  { slug = "messages/da", source = "html/hercmsda.html", title = "DA: disk emulation", stage = 0 },
+  { slug = "messages/dc", source = "html/hercmsdc.html", title = "DC: dasdcopy", stage = 0 },
+  { slug = "messages/dg", source = "html/hercmsdg.html", title = "DG: external GUI", stage = 0 },
+  { slug = "messages/di", source = "html/hercmsdi.html", title = "DI: dasdinit", stage = 0 },
+  { slug = "messages/dl", source = "html/hercmsdl.html", title = "DL: dasdload", stage = 0 },
+  { slug = "messages/dn", source = "html/hercmsdn.html", title = "DN: diagnose", stage = 0 },
+  { slug = "messages/ds", source = "html/hercmsds.html", title = "DS: dasdisup", stage = 0 },
+  { slug = "messages/dt", source = "html/hercmsdt.html", title = "DT: dasdcat", stage = 0 },
+  { slug = "messages/du", source = "html/hercmsdu.html", title = "DU: disk utilities", stage = 0 },
+  { slug = "messages/hd", source = "html/hercmshd.html", title = "HD: dynamic loader", stage = 0 },
+  { slug = "messages/he", source = "html/hercmshe.html", title = "HE: hetinit", stage = 0 },
+  { slug = "messages/hg", source = "html/hercmshg.html", title = "HG: hetget", stage = 0 },
+  { slug = "messages/hm", source = "html/hercmshm.html", title = "HM: hetmap", stage = 0 },
+  { slug = "messages/ht", source = "html/hercmsht.html", title = "HT: HTTP server", stage = 0 },
+  { slug = "messages/hu", source = "html/hercmshu.html", title = "HU: hetupd", stage = 0 },
+  { slug = "messages/if", source = "html/hercmsif.html", title = "IF: hercifc", stage = 0 },
+  { slug = "messages/in", source = "html/hercmsin.html", title = "IN: initialization", stage = 0 },
+  { slug = "messages/lc", source = "html/hercmslc.html", title = "LC: LAN channel station", stage = 0 },
+  { slug = "messages/lg", source = "html/hercmslg.html", title = "LG: log functions", stage = 0 },
+  { slug = "messages/pn", source = "html/hercmspn.html", title = "PN: control panel", stage = 0 },
+  { slug = "messages/pr", source = "html/hercmspr.html", title = "PR: printer", stage = 0 },
+  { slug = "messages/pu", source = "html/hercmspu.html", title = "PU: card punch", stage = 0 },
+  { slug = "messages/rd", source = "html/hercmsrd.html", title = "RD: card reader", stage = 0 },
+  { slug = "messages/sd", source = "html/hercmssd.html", title = "SD: socket devices", stage = 0 },
+  { slug = "messages/ta", source = "html/hercmsta.html", title = "TA: tape", stage = 0 },
+  { slug = "messages/tc", source = "html/hercmstc.html", title = "TC: tapecopy", stage = 0 },
+  { slug = "messages/te", source = "html/hercmste.html", title = "TE: terminals", stage = 0 },
+  { slug = "messages/tm", source = "html/hercmstm.html", title = "TM: tapemap", stage = 0 },
+  { slug = "messages/ts", source = "html/hercmsts.html", title = "TS: tapesplt", stage = 0 },
+  { slug = "messages/tt", source = "html/hercmstt.html", title = "TT: clock and timers", stage = 0 },
+  { slug = "messages/tu", source = "html/hercmstu.html", title = "TU: TUN/TAP", stage = 0 },
+  { slug = "messages/vm", source = "html/hercmsvm.html", title = "VM: VM/CP emulation", stage = 0 },
+]
+
+[[section]]
+title = "Hyperion background"
+pages = [
+  { slug = "hyperion/overview", source = "html/index.html", title = "About Hyperion", stage = 0 },
+  { slug = "hyperion/whats-new", source = "html/hercnew.html", title = "What's new in Hyperion", stage = 0 },
+  { slug = "hyperion/release-notes", source = "html/hercrnot.html", title = "Hyperion release notes", stage = 0 },
+  { slug = "hyperion/known-issues", source = "readme/README.ISSUES.md", title = "Known issues", stage = 0 },
+  { slug = "hyperion/apl-360", source = "readme/README.APL360.md", title = "APL\\360", stage = 0 },
+  { slug = "hyperion/rxvt4apl", source = "readme/README.RXVT4APL.md", title = "rxvt4apl", stage = 0 },
+  { slug = "hyperion/build-unix", source = "BUILDING", title = "Build on Unix", stage = 0 },
+  { slug = "hyperion/install-unix", source = "INSTALL", title = "Install on Unix", stage = 0 },
+  { slug = "hyperion/build-windows", source = "readme/README.WIN64.md", title = "Build on Windows", stage = 0 },
+  { slug = "hyperion/build-msvc", source = "readme/README.MSVC.md", title = "Build with MSVC (old)", stage = 0 },
+  { slug = "hyperion/build-mingw", source = "readme/README.MINGW.md", title = "Build with MinGW (old)", stage = 0 },
+  { slug = "hyperion/build-macos", source = "readme/README.OSX.md", title = "Build on macOS", stage = 0 },
+  { slug = "hyperion/build-freebsd", source = "readme/README.FreeBSD.md", title = "Build on FreeBSD", stage = 0 },
+  { slug = "hyperion/build-bsd", source = "readme/README.BSD.md", title = "BSD notes", stage = 0 },
+  { slug = "hyperion/build-aix", source = "readme/README.AIX.md", title = "Build on AIX", stage = 0 },
+  { slug = "hyperion/build-solaris", source = "readme/README.SUN.md", title = "Build on Solaris", stage = 0 },
+  { slug = "hyperion/external-packages", source = "readme/README.EXTPKG.md", title = "External packages", stage = 0 },
+  { slug = "hyperion/add-source-files", source = "readme/README.ADDING.md", title = "Add source files", stage = 0 },
+  { slug = "hyperion/dynamic-loader", source = "readme/README.HDL.md", title = "Dynamic loader", stage = 0 },
+  { slug = "hyperion/dynamic-modules", source = "readme/README.DYNMOD.md", title = "Dynamic modules on Windows", stage = 0 },
+  { slug = "hyperion/ptt-tracing", source = "readme/README.PTT.md", title = "PTT tracing", stage = 0 },
+  { slug = "hyperion/qa-builds", source = "readme/README.HQA.md", title = "QA build scenarios", stage = 0 },
+  { slug = "hyperion/run-tests", source = "tests/README.md", title = "Run the tests", stage = 0 },
+  { slug = "hyperion/license", source = "html/herclic.html", title = "Q Public License", stage = 0 },
+]
+
+# Anchors that do not work upstream, or that the conversion removes, and the replacement.
+[anchors]
+pagetop = "#"
+netdev = "#NETDEV"
+DIAL = "#dial"
+device_definitions = "#device-statements"
+Integration-with-RSCS = "#"
+
+# Upstream files that are not pages, and the reason.
+[omitted]
+"html/hercules.html" = "Frame page of the Hyperion web console"
+"html/tasks.html" = "Menu of the Hyperion web console"
+"html/fishgui.html" = "Control panel of the Hyperion web console"
+"CHANGES" = "Change log of the C source. What's new and the release notes are included."
+"RELEASE.NOTES" = "Contains only a link to the release notes page"
+"readme/README.RUNTEST.md" = "Contains only a link to tests/README.md"
