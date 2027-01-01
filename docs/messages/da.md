@@ -1,0 +1,23 @@
+# DA: disk emulation
+
+{{#include ../notices/messages.md}}
+
+This page describes the DASD emulation messages for the Hercules S/370, ESA/390, and z/Architecture emulator.
+
+### Messages
+
+#### <span id="HHCDA001I"></span> HHCDA001I
+
+Meaning
+
+:   <!-- list -->
+
+Issued by
+:   ckddasd.c, function
+
+------------------------------------------------------------------------
+
+If you have a question about Hercules, see the [Hercules Frequently-Asked Questions](../guide/faq.md) page.
+
+
+<p class="source">Converted from <a href="https://github.com/SDL-Hercules-390/hyperion/blob/e4b3c8b8a65cbbcaa81f41601ddfae5f99903c27/html/hercmsda.html">html/hercmsda.html</a> of Hyperion, copyright Roger Bowler and others. The format and the links are changed. <a href="../hyperion/license.html">Q Public License 1.0</a>.</p>

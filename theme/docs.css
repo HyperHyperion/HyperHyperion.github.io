@@ -1,0 +1,73 @@
+/* Layout rules for the documentation. Colors and fonts come from site/brand/css/brand.css. */
+html.light, html.navy {
+  --bg: var(--hh-background);
+  --fg: var(--hh-text);
+  --sidebar-bg: var(--hh-background);
+  --sidebar-header-border-color: var(--hh-accent);
+  --sidebar-fg: var(--hh-text);
+  --sidebar-active: var(--hh-link);
+  --sidebar-non-existant: var(--hh-text-muted);
+  --sidebar-spacer: var(--hh-border);
+  --scrollbar: var(--hh-text-muted);
+  --icons: var(--hh-text-muted);
+  --icons-hover: var(--hh-text);
+  --links: var(--hh-link);
+  --inline-code-color: var(--hh-text);
+  --theme-popup-bg: var(--hh-background);
+  --theme-popup-border: var(--hh-border);
+  --theme-hover: var(--hh-surface);
+  --quote-bg: var(--hh-surface);
+  --quote-border: var(--hh-border);
+  --table-border-color: var(--hh-border);
+  --table-header-bg: var(--hh-surface);
+  --table-alternate-bg: var(--hh-background);
+  --searchbar-bg: var(--hh-background);
+  --searchbar-fg: var(--hh-text);
+  --searchbar-border-color: var(--hh-border);
+  --searchresults-header-fg: var(--hh-text-muted);
+  --searchresults-border-color: var(--hh-border);
+  --searchresults-li-bg: var(--hh-surface);
+  --content-max-width: 860px;
+  --sidebar-width: 290px;
+  --mono-font: var(--hh-font-code);
+}
+html { font-family: var(--hh-font-body); }
+body { font-size: 1.7rem; }
+h1, h2, h3, h4, h5 { font-family: var(--hh-font-body); line-height: 1.2; }
+.content h1 { font-family: var(--hh-font-heading); font-weight: 800; letter-spacing: var(--hh-heading-tracking); font-size: clamp(2.5rem, 4vw, 3.4rem); margin-block: 2.4rem 2rem; text-wrap: balance; }
+.content h2 { font-size: 2.5rem; margin-block-start: 4.4rem; }
+.content h3 { font-size: 2rem; margin-block-start: 3.4rem; }
+.content h4 { font-size: 1.7rem; margin-block-start: 3rem; }
+.content a:not(.header) { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+.content a.header:hover { text-decoration: none; }
+.content pre { background: var(--hh-code-background); color: var(--hh-code-text); padding: 1.8rem 2rem; overflow-x: auto; font-family: var(--hh-font-code); font-size: 1.2rem; line-height: 1.65; border-radius: var(--hh-radius); }
+.content pre a:not(.header) { color: inherit; }
+.content pre > code { background: none; color: inherit; padding: 0; font-size: 1em; }
+.content :not(pre) > code { background: var(--hh-surface); font-size: .8em; overflow-wrap: anywhere; }
+.content dt { font-weight: 600; margin-block-start: 2.2rem; scroll-margin-top: 7rem; }
+.content dd { margin-inline-start: 2.4rem; }
+.content img { max-width: 100%; }
+.content span[id] { scroll-margin-top: 7rem; }
+.content table { margin-inline: 0; }
+.sidebar .part-title { color: var(--hh-text); font-family: var(--hh-font-body); font-size: 1.5rem; }
+.notice { border: 1px solid var(--hh-border); border-radius: 4px; padding: .2rem 1.6rem; margin-block: 0 3rem; background: var(--hh-surface); }
+.notice p { margin-block: 1rem; }
+.notice.works { background: none; border: 2px solid var(--hh-link); }
+.source { margin-block-start: 5rem; padding-block-start: 1.4rem; border-block-start: 1px solid var(--hh-border); color: var(--hh-text-muted); font-size: 1.35rem; }
+/* Only the light theme and one dark theme have brand colors. */
+#mdbook-theme-rust, #mdbook-theme-coal, #mdbook-theme-ayu { display: none; }
+.menu-title { font-family: var(--hh-font-body); font-size: 1.8rem; font-weight: 600; }
+.content ul + p, .content ol + p { margin-block-start: 1.6rem; }
+.content :is(h1, h2, h3, h4, h5, dt) code { background: none; padding: 0; font-size: .86em; }
+/* The brand has one color for links and code highlights, so code has no other colors. */
+.content pre .hljs, .content pre [class^="hljs-"] { color: inherit; background: none; }
+
+.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 2.8rem; margin-block: var(--menu-bar-height) calc(0px - var(--menu-bar-height)); padding: 1.2rem 1.5rem; }
+.site-header img { display: block; width: 220px; height: auto; }
+.site-header nav { display: flex; gap: 2.4rem; }
+.site-header nav a { color: var(--hh-text); }
+.light .for-dark, .navy .for-light { display: none !important; }
+.menu-title { visibility: hidden; }
+.sidebar { border-inline-end: 1px solid var(--hh-border); }
+.sidebar .chapter a.active { font-weight: 700; }
+.content th { text-align: start; }

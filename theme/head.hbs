@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="{{ path_to_root }}../brand/css/brand.css">
+<script>
+  // The brand styles use data-theme. mdBook uses a class, so copy the class to data-theme.
+  {
+    const root = document.documentElement;
+    const copyTheme = () => { root.dataset.theme = root.classList.contains("navy") ? "dark" : "light"; };
+    new MutationObserver(copyTheme).observe(root, { attributes: true, attributeFilter: ["class"] });
+    copyTheme();
+  }
+</script>

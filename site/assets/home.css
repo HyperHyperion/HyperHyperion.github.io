@@ -1,0 +1,53 @@
+/* Layout rules for the home page. Colors and fonts come from brand/css/brand.css. */
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--hh-background); color: var(--hh-text); font: 18px/1.55 var(--hh-font-body); }
+h1 { font-family: var(--hh-font-heading); font-weight: 800; letter-spacing: var(--hh-heading-tracking); font-size: clamp(31px, 3.9vw, 50px); line-height: 1.16; margin: 0 0 24px; text-wrap: balance; }
+h2 { font-size: clamp(25px, 2.5vw, 33px); line-height: 1.15; margin: 0 0 14px; text-wrap: balance; }
+h3 { font-size: 19px; margin: 0 0 8px; }
+p { margin: 0 0 16px; max-width: 60ch; }
+a { color: var(--hh-link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--hh-link); outline-offset: 3px; }
+
+header, section, footer { padding-inline: max(20px, calc((100vw - 1180px) / 2)); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-block: 16px; }
+.logo img { display: block; }
+nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
+nav a { color: var(--hh-text); text-decoration: none; padding-block: 10px; }
+nav a:hover { text-decoration: underline; }
+
+/* The title area looks like striped printer paper, with its holes at the two edges. */
+.title { position: relative; display: grid; grid-template-columns: 1fr minmax(0, 340px); gap: 48px 64px; align-items: center; padding-block: 72px; background: var(--hh-green-bar-paper); }
+.title::before, .title::after { content: ""; position: absolute; inset-block: 0; width: 32px; background: radial-gradient(circle, var(--hh-border) 0 7px, transparent 7.5px) 0 0 / 32px var(--hh-bar); }
+.title::before { left: 0; }
+.title::after { right: 0; }
+.title p { font-size: 20px; }
+.title svg { display: block; width: 100%; }
+.first { fill: var(--hh-accent); }
+.second:not(.button) { fill: var(--hh-text); }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 0; }
+.button { background: var(--hh-button); color: var(--hh-button-text); border: 2px solid var(--hh-button); border-radius: var(--hh-radius); padding: 10px 22px; font-size: 17px; font-weight: 700; text-decoration: none; }
+.button.second { background: var(--hh-background); color: var(--hh-text); border-color: var(--hh-text); }
+
+.progress, .config { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; align-items: start; }
+.progress, .find, .config { padding-block: clamp(44px, 5.5vw, 76px); }
+ol { margin: 0; padding: 0; list-style: none; counter-reset: stage; }
+li { display: flex; gap: 14px; align-items: baseline; padding: 9px 14px; border-top: 1px solid var(--hh-border); counter-increment: stage; }
+li::before { content: counter(stage); font-weight: 700; color: var(--hh-link); }
+li span { margin-inline-start: auto; color: var(--hh-text-muted); font-size: 16px; }
+.now { background: var(--hh-surface); font-weight: 700; border-radius: var(--hh-radius); }
+.now span { color: var(--hh-link); }
+
+.find { border-top: 1px solid var(--hh-border); }
+.columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 48px; margin-top: 30px; }
+.columns a { display: block; padding-block: 9px; border-top: 1px solid var(--hh-border); }
+.config { align-items: center; border-top: 1px solid var(--hh-border); }
+pre { margin: 0; padding: 24px; overflow-x: auto; background: var(--hh-code-background); color: var(--hh-code-text); border-radius: var(--hh-radius); font: 14px/1.7 var(--hh-font-code); }
+pre code { font: inherit; }
+footer { padding-block: 32px; font-size: 16px; color: var(--hh-text-muted); border-top: 1px solid var(--hh-border); }
+footer p { max-width: 90ch; }
+
+@media (max-width: 820px) {
+  .title, .progress, .config, .columns { grid-template-columns: minmax(0, 1fr); }
+  .title { padding: 48px 48px; }
+  .title svg { max-width: 190px; order: -1; }
+}

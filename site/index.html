@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyperHyperion</title>
+<meta name="description" content="HyperHyperion is a Rust version of the Hyperion mainframe emulator for System/370, ESA/390 and z/Architecture.">
+<meta property="og:image" content="https://hyperhyperion.github.io/brand/social/preview.png">
+<link rel="icon" href="brand/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="brand/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="brand/css/brand.css">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="./"><picture><source srcset="brand/logo/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/logo/logo.svg" alt="HyperHyperion" width="266" height="34"></picture></a>
+  <nav aria-label="Main">
+    <a href="docs/index.html">Documentation</a>
+    <a href="docs/project/status.html">Status</a>
+    <a href="https://github.com/HyperHyperion/core">Source</a>
+  </nav>
+</header>
+
+<main>
+<section class="title">
+  <div class="intro">
+    <h1>Run mainframe systems on the computer you have</h1>
+    <p>HyperHyperion is a Rust version of the Hyperion mainframe emulator. It is at an early stage, and cannot run an operating system yet.</p>
+    <p class="actions"><a class="button" href="docs/index.html">Read the documentation</a> <a class="button second" href="https://github.com/HyperHyperion/core">View the source</a></p>
+  </div>
+  <svg viewBox="5 5 54 54" aria-hidden="true"><path class="first" transform="translate(5 13)" d="M0 0H14V16H26V0H40V46H26V28H14V46H0Z"/><path class="second" transform="translate(19 5)" d="M0 0H14V16H26V0H40V46H26V28H14V46H0Z"/></svg>
+</section>
+
+<section class="progress">
+  <div>
+    <h2>Stage 1 of 7 is in progress</h2>
+    <p>Guest storage works. The CPU loop and the first instructions are next. MVS 3.8j is the first operating system, in stage 3.</p>
+    <p><a href="docs/project/status.html">See what works now</a></p>
+  </div>
+  <ol>
+    <li class="now">Foundation <span>In progress</span></li>
+    <li>Instructions</li>
+    <li>First operating system <span>MVS 3.8j</span></li>
+    <li>z/Architecture system <span>Linux on Z</span></li>
+    <li>Tape and network</li>
+    <li>Advanced facilities</li>
+    <li>Tools</li>
+  </ol>
+</section>
+
+<section class="find">
+  <h2>Find it in the documentation</h2>
+  <p>The Hyperion documentation is here, in one place that you can search. Each page shows if HyperHyperion has the feature.</p>
+  <div class="columns">
+    <div>
+      <h3>Set up a machine</h3>
+      <a href="docs/guide/install-and-operate.html">Install and operate</a>
+      <a href="docs/guide/configuration-file.html">Configuration file</a>
+      <a href="docs/guide/create-disks.html">Create disk volumes</a>
+      <a href="docs/guide/terminals.html">Terminals and Telnet</a>
+    </div>
+    <div>
+      <h3>Connect devices</h3>
+      <a href="docs/devices/networking.html">Network devices</a>
+      <a href="docs/devices/tape.html">Tape</a>
+      <a href="docs/guide/shared-devices.html">Shared device server</a>
+      <a href="docs/devices/sna.html">SNA</a>
+    </div>
+    <div>
+      <h3>Look up a detail</h3>
+      <a href="docs/reference/commands.html">Console commands</a>
+      <a href="docs/messages/index.html">System messages</a>
+      <a href="docs/guide/faq.html">Frequently asked questions</a>
+      <a href="docs/project/coverage.html">Documentation coverage</a>
+    </div>
+  </div>
+</section>
+
+<section class="config">
+  <div>
+    <h2>Keep your configuration, or choose a new format</h2>
+    <p>HyperHyperion will read your Hyperion configuration file without changes. It will also read TOML, YAML and JSON. This is planned for stage 3.</p>
+    <p><a href="docs/project/configuration-formats.html">Compare the four formats</a></p>
+  </div>
+<pre tabindex="0"><code>[machine]
+architecture = "z/Arch"
+cpus = 2
+main_storage = "4G"
+
+[[device]]
+number = "0120"
+type = "3390"
+args = ["dasd/linux.cckd"]</code></pre>
+</section>
+</main>
+
+<footer>
+  <p>HyperHyperion is translated from <a href="https://github.com/SDL-Hercules-390/hyperion">Hyperion</a>, copyright Roger Bowler and others, and uses the same <a href="docs/hyperion/license.html">Q Public License 1.0</a>.</p>
+  <p>IBM, System/370, ESA/390 and z/Architecture are trademarks or registered trademarks of IBM Corporation.</p>
+</footer>
+</body>
+</html>
