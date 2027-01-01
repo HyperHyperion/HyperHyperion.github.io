@@ -2,7 +2,7 @@
 
 <div class="notice planned">
 
-**HyperHyperion cannot run an operating system yet.** The port is at stage 1 of 7. Most pages describe Hyperion, and a notice at the top of each page gives the stage that brings the feature.
+**HyperHyperion cannot run an operating system yet.** The port is at stage 3 of 7. Most pages describe Hyperion, and a notice at the top of each page gives the stage that brings the feature.
 
 </div>
 
