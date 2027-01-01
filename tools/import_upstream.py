@@ -206,7 +206,7 @@ class HtmlFile(Converter):
         body = soup.body
         for tag in body.find_all(self.REMOVE):
             tag.decompose()
-        for tag in body.select("a[onclick], p.lastupd"):
+        for tag in body.select("a[onclick], a:has(img[src$=\"back.gif\"]), p.lastupd"):
             tag.decompose()
         for tag in body.find_all("tt"):
             tag.name = "code"
