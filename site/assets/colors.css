@@ -1,0 +1,30 @@
+/* Neutral backgrounds for the site. These values replace the green ones in brand/css/brand.css. */
+:root {
+  --hh-background: #FFFFFF;
+  --hh-surface: #F2F3F4;
+  --hh-text: #1A1C1E;
+  --hh-text-muted: #565B60;
+  --hh-border: #D8DBDE;
+  --hh-code-background: #1E2023;
+  --hh-code-text: #F1F2F3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --hh-background: #16181A;
+    --hh-surface: #222528;
+    --hh-text: #E8EAEC;
+    --hh-text-muted: #A7ACB1;
+    --hh-border: #383C41;
+    --hh-code-background: #0D0E10;
+    --hh-code-text: #E8EAEC;
+  }
+}
+:root[data-theme="dark"] {
+  --hh-background: #16181A;
+  --hh-surface: #222528;
+  --hh-text: #E8EAEC;
+  --hh-text-muted: #A7ACB1;
+  --hh-border: #383C41;
+  --hh-code-background: #0D0E10;
+  --hh-code-text: #E8EAEC;
+}

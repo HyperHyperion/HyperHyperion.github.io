@@ -8,6 +8,7 @@
 | `docs/notices/` | Status notices that the pages include |
 | `docs/SUMMARY.md` | Sidebar of the documentation |
 | `site/` | Home page |
+| `site/assets/colors.css` | Neutral background, text and border colors, which replace the green ones of the brand |
 | `site/brand/` | Copy of the styles, fonts, icons and logos from the [brand repository](https://github.com/HyperHyperion/brand). Do not edit this copy. |
 | `theme/` | Layout of the documentation pages |
 | `tools/manifest.toml` | List of the Hyperion documents and their pages |
