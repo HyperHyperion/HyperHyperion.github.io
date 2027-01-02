@@ -1,8 +1,8 @@
 # HyperHyperion documentation
 
-<div class="notice planned">
+<div class="notice works">
 
-**HyperHyperion cannot run an operating system yet.** The port is at stage 3 of 7. Most pages describe Hyperion, and a notice at the top of each page gives the stage that brings the feature.
+**HyperHyperion can run MVS 3.8j.** The port is at stage 4 of 7. Most pages describe Hyperion, and a notice at the top of each page tells you if HyperHyperion has the feature.
 
 </div>
 
